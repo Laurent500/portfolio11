@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FANOMEZANTSOA Andriniaina Laurent — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Particules de fond -->
+  <canvas id="particles"></canvas>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>LAL<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#apropos" class="nav-link">À Propos</a></li>
+      <li><a href="#competences" class="nav-link">Compétences</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span>Disponible</span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-photo-wrapper">
+        <div class="photo-ring ring1"></div>
+        <div class="photo-ring ring2"></div>
+        <div class="photo-ring ring3"></div>
+        <img src="monphoto.jpg" alt="Laurent Andriniaina" class="hero-photo" onerror="this.src='https://ui-avatars.com/api/?name=Laurent+Andriniaina&size=200&background=0a1f6e&color=00d4ff&bold=true&font-size=0.35'"/>
+      </div>
+      <div class="hero-text">
+        <div class="hero-subtitle animate-slide">Développeur Web · DA2I · EMIT Fianarantsoa</div>
+        <h1 class="hero-name animate-slide delay1">
+          FANOMEZANTSOA<br/>
+          <span class="name-accent">Andriniaina Laurent</span>
+        </h1>
+        <p class="hero-tagline animate-slide delay2">
+          Jeune développeur <span class="highlight">sérieux</span>, <span class="highlight">motivé</span> et <span class="highlight">passionné</span> — prêt à transformer vos idées en solutions digitales.
+        </p>
+        <div class="hero-badges animate-slide delay3">
+          <span class="badge">🎓 19 ans</span>
+          <span class="badge">💻 DA2I</span>
+          <span class="badge">🚀 Disponible</span>
+        </div>
+        <div class="hero-cta animate-slide delay4">
+          <a href="#contact" class="btn btn-primary">Me Contacter</a>
+          <a href="#competences" class="btn btn-outline">Mes Compétences</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section id="apropos" class="section apropos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01</span>
+        <h2 class="section-title">À Propos <span class="title-accent">de Moi</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="apropos-grid">
+        <div class="apropos-card card-reveal">
+          <div class="card-icon">🎯</div>
+          <h3>Qui suis-je ?</h3>
+          <p>Étudiant en <strong>Informatique</strong> à l'EMIT Fianarantsoa, spécialité <strong>Développement d'Applications Internet et Intranet (DA2I)</strong>. J'ai 19 ans et une passion profonde pour le développement web.</p>
+        </div>
+        <div class="apropos-school card-reveal delay1">
+          <div class="school-logos">
+            <div class="school-logo-box">
+              <img src="logo.png" alt="Logo EMIT" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="logo-placeholder" style="display:none">EMIT</div>
+            </div>
+            <div class="school-logo-box">
+              <img src="uf.png" alt="Logo École 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="logo-placeholder" style="display:none">UF</div>
+            </div>
+          </div>
+          <div class="school-info">
+            <img src="photoecole.png" alt="EMIT Fianarantsoa" class="school-photo" onerror="this.style.display='none'"/>
+            <h3>EMIT Fianarantsoa</h3>
+            <p>École de Management et d'Innovation Technologique</p>
+            <span class="school-badge">Filière Informatique · DA2I</span>
+          </div>
+        </div>
+        <div class="apropos-card card-reveal delay2">
+          <div class="card-icon">💡</div>
+          <h3>Ma Vision</h3>
+          <p>Je crois que chaque ligne de code peut faire la différence. Mon objectif est de concevoir des applications web <strong>performantes</strong>, <strong>élégantes</strong> et <strong>accessibles</strong> à tous.</p>
+        </div>
+        <div class="apropos-card card-reveal delay3">
+          <div class="card-icon">🔥</div>
+          <h3>Mes Valeurs</h3>
+          <ul class="values-list">
+            <li><span>✅</span> Sérieux & Professionnalisme</li>
+            <li><span>✅</span> Motivation & Rigueur</li>
+            <li><span>✅</span> Curiosité & Innovation</li>
+            <li><span>✅</span> Travail d'équipe</li>
+            <li><span>✅</span> Apprentissage continu</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section id="competences" class="section competences">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02</span>
+        <h2 class="section-title">Mes <span class="title-accent">Compétences</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="skills-categories">
+        <!-- Frontend -->
+        <div class="skills-group card-reveal">
+          <h3 class="skills-group-title"><span>🌐</span> Développement Frontend</h3>
+          <div class="skill-bars">
+            <div class="skill-item">
+              <div class="skill-label"><span>HTML5</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>CSS3</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>JavaScript</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>Bootstrap</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="70"></div></div>
+            </div>
+          </div>
+        </div>
+        <!-- Backend -->
+        <div class="skills-group card-reveal delay1">
+          <h3 class="skills-group-title"><span>⚙️</span> Développement Backend</h3>
+          <div class="skill-bars">
+            <div class="skill-item">
+              <div class="skill-label"><span>PHP</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>MySQL / SQL</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>Python</span><span class="skill-pct">65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="65"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>Java</span><span class="skill-pct">60%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="60"></div></div>
+            </div>
+          </div>
+        </div>
+        <!-- Outils -->
+        <div class="skills-group card-reveal delay2">
+          <h3 class="skills-group-title"><span>🛠️</span> Outils & Technologies</h3>
+          <div class="tools-grid">
+            <div class="tool-tag">Git</div>
+            <div class="tool-tag">GitHub</div>
+            <div class="tool-tag">VS Code</div>
+            <div class="tool-tag">Figma</div>
+            <div class="tool-tag">XAMPP</div>
+            <div class="tool-tag">Laragon</div>
+            <div class="tool-tag">WordPress</div>
+            <div class="tool-tag">Merise</div>
+            <div class="tool-tag">UML</div>
+            <div class="tool-tag">REST API</div>
+          </div>
+        </div>
+        <!-- Soft Skills -->
+        <div class="skills-group card-reveal delay3">
+          <h3 class="skills-group-title"><span>🧠</span> Soft Skills</h3>
+          <div class="soft-skills">
+            <div class="soft-item"><div class="soft-circle" data-val="95">95%</div><span>Motivation</span></div>
+            <div class="soft-item"><div class="soft-circle" data-val="90">90%</div><span>Sérieux</span></div>
+            <div class="soft-item"><div class="soft-circle" data-val="88">88%</div><span>Rigueur</span></div>
+            <div class="soft-item"><div class="soft-circle" data-val="85">85%</div><span>Adaptabilité</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03</span>
+        <h2 class="section-title">Me <span class="title-accent">Contacter</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info card-reveal">
+          <p class="contact-intro">Je suis ouvert à toute opportunité de stage, de projet ou de collaboration. N'hésitez pas à me contacter !</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:laurentandriniaina55@gmail.com">laurentandriniaina55@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📱</span>
+              <div>
+                <span class="contact-label">Téléphone</span>
+                <a href="tel:+261386813012">038 68 130 12</a><br/>
+                <a href="tel:+261331782051">033 17 820 51</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">💻</span>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/Laurent500" target="_blank">github.com/Laurent500</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🌐</span>
+              <div>
+                <span class="contact-label">Facebook</span>
+                <a href="https://facebook.com/Laurent Andriniaina" target="_blank">Laurent Andriniaina</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card card-reveal delay1">
+          <div class="contact-card-inner">
+            <div class="card-glow"></div>
+            <h3>Laurent<br/><span>Andriniaina</span></h3>
+            <p>Développeur Web · DA2I</p>
+            <div class="card-divider"></div>
+            <p class="card-school">EMIT Fianarantsoa</p>
+            <p class="card-age">19 ans · Madagascar</p>
+            <div class="card-socials">
+              <a href="https://github.com/Laurent500" target="_blank" class="social-btn">GitHub</a>
+              <a href="mailto:laurentandriniaina55@gmail.com" class="social-btn">Email</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 <span class="footer-name">FANOMEZANTSOA Andriniaina Laurent</span> · Fait avec ❤️ & passion</p>
+    <p class="footer-school">EMIT Fianarantsoa · Informatique · DA2I</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
